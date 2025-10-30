@@ -1,0 +1,33 @@
+﻿@model Online_Shop.Models.product
+@{
+    ViewBag.Title = "Buy";
+    Layout = "~/Views/Shared/Template.cshtml";
+}
+
+<h2>Buy</h2>
+
+<img src="/@Model.pimage" />
+<br />
+<label>Pid</label>
+@Model.pid
+<br />
+<label>Pname</label>
+@Model.pname
+<br />
+<label>Price</label>
+@Model.price
+<br />
+<label>Description</label>
+@Model.description
+<br />
+
+
+
+
+<form method="post">
+    <input type="text" class="form-control" name="qty" />
+    <input type="submit" value="confirms Purchase" class="btn btn-succes" />
+
+</form>
+
+@ViewData["u"]

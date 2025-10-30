@@ -1,0 +1,19 @@
+﻿@model List<MyMVCCORE.Models.Mycontact>
+<div class=" btn btn-success">Welcome @ViewData["s"]</div>
+<div class=" btn btn-success">Welcome @Context.Session.GetString("u")</div>
+
+<div class="row">
+    @foreach (var t in Model)
+    {
+        <div class="col-md-6" style="border:3px solid blue">
+            <div>@t.Contactid</div>
+            <div>@t.Firstname</div>
+            <a asp-action="Detail" asp-route-cid="@t.Contactid" class=" ="btn btn-info>show all</a>
+        </div>
+    }
+</div>
+
+
+
+
+

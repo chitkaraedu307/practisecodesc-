@@ -1,0 +1,11 @@
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\bin\Debug\net9.0\MyMathLib.deps.json
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\bin\Debug\net9.0\MyMathLib.dll
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\bin\Debug\net9.0\MyMathLib.pdb
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\MyMathLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\MyMathLib.AssemblyInfoInputs.cache
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\MyMathLib.AssemblyInfo.cs
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\MyMathLib.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\MyMathLib.dll
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\refint\MyMathLib.dll
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\MyMathLib.pdb
+C:\Users\kapil.x1\source\repos\MOQDEMO\MyMathLib'\obj\Debug\net9.0\ref\MyMathLib.dll

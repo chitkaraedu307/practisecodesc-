@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="moviesdbModelStoreContainer" CdmEntityContainer="moviesdbEntities">
+    <EntitySetMapping Name="Movies">
+      <EntityTypeMapping TypeName="moviesdbModel.Movie">
+        <MappingFragment StoreEntitySet="Movie">
+          <ScalarProperty Name="movieid" ColumnName="movieid" />
+          <ScalarProperty Name="moviename" ColumnName="moviename" />
+          <ScalarProperty Name="actor" ColumnName="actor" />
+          <ScalarProperty Name="actress" ColumnName="actress" />
+          <ScalarProperty Name="YOR" ColumnName="YOR" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="mymoviebyid" FunctionName="moviesdbModel.Store.mymoviebyid">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="moviesdbModel.mymoviebyid_Result">
+          <ScalarProperty Name="movieid" ColumnName="movieid" />
+          <ScalarProperty Name="moviename" ColumnName="moviename" />
+          <ScalarProperty Name="actor" ColumnName="actor" />
+          <ScalarProperty Name="actress" ColumnName="actress" />
+          <ScalarProperty Name="YOR" ColumnName="YOR" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="Customers">
+      <EntityTypeMapping TypeName="moviesdbModel.Customer">
+        <MappingFragment StoreEntitySet="Customers">
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="CAddress" ColumnName="CAddress" />
+          <ScalarProperty Name="CustName" ColumnName="CustName" />
+          <ScalarProperty Name="CustId" ColumnName="CustId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Orders">
+      <EntityTypeMapping TypeName="moviesdbModel.Order">
+        <MappingFragment StoreEntitySet="Orders">
+          <ScalarProperty Name="Qty" ColumnName="Qty" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="PId" ColumnName="PId" />
+          <ScalarProperty Name="CustId" ColumnName="CustId" />
+          <ScalarProperty Name="OrderId" ColumnName="OrderId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Products">
+      <EntityTypeMapping TypeName="moviesdbModel.Product">
+        <MappingFragment StoreEntitySet="Products">
+          <ScalarProperty Name="TotalStock" ColumnName="TotalStock" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="PId" ColumnName="PId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

@@ -1,0 +1,13 @@
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\bin\Debug\EfProject.exe.config
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\bin\Debug\EfProject.exe
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\bin\Debug\EfProject.pdb
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\bin\Debug\EntityFramework.dll
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\bin\Debug\EntityFramework.xml
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\obj\Debug\EfProject.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\obj\Debug\EfProject.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\obj\Debug\EfProject.csproj.Up2Date
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\obj\Debug\EfProject.exe
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\obj\Debug\EfProject.pdb
+C:\Users\kapil.x1\source\repos\EfProject\EfProject\obj\Debug\EfProject.exe.config

@@ -1,0 +1,8 @@
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\bin\Debug\Assignmmt2.exe.config
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\bin\Debug\Assignmmt2.exe
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\bin\Debug\Assignmmt2.pdb
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\obj\Debug\Assignmmt2.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\obj\Debug\Assignmmt2.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\obj\Debug\Assignmmt2.exe
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\obj\Debug\Assignmmt2.pdb
+C:\Users\kapil.x1\source\repos\Assignmmt2\Assignmmt2\obj\Debug\Assignmmt2.exe.config

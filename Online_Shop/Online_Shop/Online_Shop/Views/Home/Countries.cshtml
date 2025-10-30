@@ -1,0 +1,37 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Countries</title>
+</head>
+<body>
+    <div>
+        @helper Display(string[] arr)
+        {
+
+           
+    <ul>
+
+
+        @foreach (var s in (string[])ViewData["d"])
+        {
+            <li>@s</li>
+        }
+    </ul>
+            
+        }
+        @Display((string[])ViewData["d"])
+        <hr/>
+        @Display(ViewBag.m)
+
+        
+
+    </div>
+</body>
+</html>

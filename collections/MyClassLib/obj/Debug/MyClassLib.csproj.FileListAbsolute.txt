@@ -1,0 +1,6 @@
+C:\Users\kapil.x1\source\repos\collections\MyClassLib\bin\Debug\MyClassLib.dll
+C:\Users\kapil.x1\source\repos\collections\MyClassLib\bin\Debug\MyClassLib.pdb
+C:\Users\kapil.x1\source\repos\collections\MyClassLib\obj\Debug\MyClassLib.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\collections\MyClassLib\obj\Debug\MyClassLib.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\collections\MyClassLib\obj\Debug\MyClassLib.dll
+C:\Users\kapil.x1\source\repos\collections\MyClassLib\obj\Debug\MyClassLib.pdb

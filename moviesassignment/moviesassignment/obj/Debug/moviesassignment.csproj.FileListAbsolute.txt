@@ -1,0 +1,8 @@
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\bin\Debug\moviesassignment.exe.config
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\bin\Debug\moviesassignment.exe
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\bin\Debug\moviesassignment.pdb
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\obj\Debug\moviesassignment.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\obj\Debug\moviesassignment.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\obj\Debug\moviesassignment.exe
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\obj\Debug\moviesassignment.pdb
+C:\Users\kapil.x1\source\repos\moviesassignment\moviesassignment\obj\Debug\moviesassignment.exe.config

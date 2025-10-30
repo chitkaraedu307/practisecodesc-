@@ -1,0 +1,15 @@
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\bin\Debug\codefirstframework.exe.config
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\bin\Debug\codefirstframework.exe
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\bin\Debug\codefirstframework.pdb
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\bin\Debug\EntityFramework.dll
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\bin\Debug\EntityFramework.xml
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirstframework.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirstframework.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirs.097AF726.Up2Date
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirstframework.exe
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirstframework.pdb
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirstframework.exe.config
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirstframework.Migrations.InitialCreate.resources
+C:\Users\kapil.x1\source\repos\EfProject\codefirstframework\obj\Debug\codefirstframework.csproj.GenerateResource.cache

@@ -1,0 +1,14 @@
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\bin\Debug\net9.0\Day1Core.exe
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\bin\Debug\net9.0\Day1Core.deps.json
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\bin\Debug\net9.0\Day1Core.runtimeconfig.json
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\bin\Debug\net9.0\Day1Core.dll
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\bin\Debug\net9.0\Day1Core.pdb
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\Day1Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\Day1Core.AssemblyInfoInputs.cache
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\Day1Core.AssemblyInfo.cs
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\Day1Core.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\Day1Core.dll
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\refint\Day1Core.dll
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\Day1Core.pdb
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\Day1Core.genruntimeconfig.cache
+C:\Users\kapil.x1\source\repos\Day1Core\Day1Core\obj\Debug\net9.0\ref\Day1Core.dll

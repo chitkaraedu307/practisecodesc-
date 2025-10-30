@@ -1,0 +1,11 @@
+C:\Users\kapil.x1\source\repos\collections\collections\bin\Debug\collections.exe.config
+C:\Users\kapil.x1\source\repos\collections\collections\bin\Debug\collections.exe
+C:\Users\kapil.x1\source\repos\collections\collections\bin\Debug\collections.pdb
+C:\Users\kapil.x1\source\repos\collections\collections\obj\Debug\collections.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\collections\collections\obj\Debug\collections.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\collections\collections\obj\Debug\collections.exe
+C:\Users\kapil.x1\source\repos\collections\collections\obj\Debug\collections.pdb
+C:\Users\kapil.x1\source\repos\collections\collections\obj\Debug\collections.exe.config
+C:\Users\kapil.x1\source\repos\collections\collections\bin\Debug\MyClassLib.dll
+C:\Users\kapil.x1\source\repos\collections\collections\bin\Debug\MyClassLib.pdb
+C:\Users\kapil.x1\source\repos\collections\collections\obj\Debug\collecti.2A54993D.Up2Date

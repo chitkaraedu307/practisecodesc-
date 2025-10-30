@@ -1,0 +1,17 @@
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\bin\Debug\net9.0-windows\windowandregexassignment.exe
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\bin\Debug\net9.0-windows\windowandregexassignment.deps.json
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\bin\Debug\net9.0-windows\windowandregexassignment.runtimeconfig.json
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\bin\Debug\net9.0-windows\windowandregexassignment.dll
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\bin\Debug\net9.0-windows\windowandregexassignment.pdb
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.Form1.resources
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.csproj.GenerateResource.cache
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.AssemblyInfoInputs.cache
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.AssemblyInfo.cs
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.dll
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\refint\windowandregexassignment.dll
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.pdb
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.genruntimeconfig.cache
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\ref\windowandregexassignment.dll
+C:\Users\kapil.x1\source\repos\windowandregexassignment\windowandregexassignment\obj\Debug\net9.0-windows\windowandregexassignment.country.resources

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|c:\\users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|solutionrelative:moviesassignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|c:\\users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\qus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|solutionrelative:moviesassignment\\qus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|c:\\users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\movies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|solutionrelative:moviesassignment\\movies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|c:\\users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02E75FE-9E4F-4767-A65F-526DC57A8FB0}|moviesassignment\\moviesassignment.csproj|solutionrelative:moviesassignment\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\Products.cs",
+              "RelativeDocumentMoniker": "moviesassignment\\Products.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\Products.cs",
+              "RelativeToolTip": "moviesassignment\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:56:18.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "qus.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\qus.cs",
+              "RelativeDocumentMoniker": "moviesassignment\\qus.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\qus.cs",
+              "RelativeToolTip": "moviesassignment\\qus.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAIA8wH0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:47:26.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Movies.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\Movies.cs",
+              "RelativeDocumentMoniker": "moviesassignment\\Movies.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\Movies.cs",
+              "RelativeToolTip": "moviesassignment\\Movies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:46:35.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\Program.cs",
+              "RelativeDocumentMoniker": "moviesassignment\\Program.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\moviesassignment\\moviesassignment\\Program.cs",
+              "RelativeToolTip": "moviesassignment\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:44:46.583Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapil.x1\\source\\repos\\ado.net\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96106A33-6589-497A-B3A6-75E038F29F71}|ado.net\\ado.net.csproj|c:\\users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\disconnecteddemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96106A33-6589-497A-B3A6-75E038F29F71}|ado.net\\ado.net.csproj|solutionrelative:ado.net\\disconnecteddemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96106A33-6589-497A-B3A6-75E038F29F71}|ado.net\\ado.net.csproj|c:\\users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96106A33-6589-497A-B3A6-75E038F29F71}|ado.net\\ado.net.csproj|solutionrelative:ado.net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96106A33-6589-497A-B3A6-75E038F29F71}|ado.net\\ado.net.csproj|c:\\users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\connecteddemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96106A33-6589-497A-B3A6-75E038F29F71}|ado.net\\ado.net.csproj|solutionrelative:ado.net\\connecteddemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Disconnecteddemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\Disconnecteddemo.cs",
+              "RelativeDocumentMoniker": "ado.net\\Disconnecteddemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\Disconnecteddemo.cs*",
+              "RelativeToolTip": "ado.net\\Disconnecteddemo.cs*",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:54:33.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "connecteddemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\connecteddemo.cs",
+              "RelativeDocumentMoniker": "ado.net\\connecteddemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\connecteddemo.cs",
+              "RelativeToolTip": "ado.net\\connecteddemo.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwC0AAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T06:51:45.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\Program.cs",
+              "RelativeDocumentMoniker": "ado.net\\Program.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\ado.net\\ado.net\\Program.cs",
+              "RelativeToolTip": "ado.net\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T06:50:37.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

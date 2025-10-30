@@ -1,0 +1,8 @@
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\bin\Debug\Threading_demo.exe.config
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\bin\Debug\Threading_demo.exe
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\bin\Debug\Threading_demo.pdb
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\obj\Debug\Threading_demo.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\obj\Debug\Threading_demo.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\obj\Debug\Threading_demo.exe
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\obj\Debug\Threading_demo.pdb
+C:\Users\kapil.x1\source\repos\Threading_demo\Threading_demo\obj\Debug\Threading_demo.exe.config

@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewBag.Title = "Login";
+    Layout = "~/Views/Shared/Template.cshtml";
+}
+
+<div style="margin-left:400px;width:700px">
+    <form method="post">
+        <input type="text" name="uname" class="form-control" /><br />
+
+        <input type="password" name="password" class="form-control" /><br />
+
+
+        <input type="submit" class="btn btn-primary" /><br />
+    </form>
+</div>
+<div class ="btn btn-danger">
+    @ViewData["err"]
+</div>
+
+<div>New User?<a href="/OnlineF1Shop/Register" class="btn btn-info">Click here</a></div>
+

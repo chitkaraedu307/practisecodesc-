@@ -1,0 +1,14 @@
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\DiDemo.exe.config
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\DiDemo.exe
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\DiDemo.pdb
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\obj\Debug\DiDemo.csproj.AssemblyReference.cache
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\obj\Debug\DiDemo.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\obj\Debug\DiDemo.exe
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\obj\Debug\DiDemo.pdb
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\Unity.Abstractions.dll
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\Unity.Container.dll
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\Unity.Abstractions.pdb
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\bin\Debug\Unity.Container.pdb
+C:\Users\kapil.x1\source\repos\DiDemo\DiDemo\obj\Debug\DiDemo.csproj.Up2Date

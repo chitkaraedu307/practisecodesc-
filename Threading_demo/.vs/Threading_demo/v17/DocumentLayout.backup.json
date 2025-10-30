@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\taskdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\taskdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\threadingassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\threadingassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\semaphoredemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\semaphoredemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\threaddemoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\threaddemoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\threadcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\threadcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\mutexdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\mutexdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\threadsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\threadsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|c:\\users\\kapil.x1\\source\\repos\\threading_demo\\threading_demo\\threadingpooldemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2DB19DC-BB0A-41D0-A249-3C114CB393EC}|Threading_demo\\Threading_demo.csproj|solutionrelative:threading_demo\\threadingpooldemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Taskdemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\Taskdemo.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\Taskdemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\Taskdemo.cs",
+              "RelativeToolTip": "Threading_demo\\Taskdemo.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAkwJ0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:18:54.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "threadingassignment.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\threadingassignment.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\threadingassignment.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\threadingassignment.cs",
+              "RelativeToolTip": "Threading_demo\\threadingassignment.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T08:53:07.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "semaphoredemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\semaphoredemo.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\semaphoredemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\semaphoredemo.cs",
+              "RelativeToolTip": "Threading_demo\\semaphoredemo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T06:52:12.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "mutexdemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\mutexdemo.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\mutexdemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\mutexdemo.cs",
+              "RelativeToolTip": "Threading_demo\\mutexdemo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwB0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T06:18:42.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ThreadSync.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\ThreadSync.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\ThreadSync.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\ThreadSync.cs",
+              "RelativeToolTip": "Threading_demo\\ThreadSync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T05:28:42.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "threadingpooldemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\threadingpooldemo.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\threadingpooldemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\threadingpooldemo.cs",
+              "RelativeToolTip": "Threading_demo\\threadingpooldemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T05:05:38.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "threadcycle.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\threadcycle.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\threadcycle.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\threadcycle.cs",
+              "RelativeToolTip": "Threading_demo\\threadcycle.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T04:29:17.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ThreadDemoclass.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\ThreadDemoclass.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\ThreadDemoclass.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\ThreadDemoclass.cs",
+              "RelativeToolTip": "Threading_demo\\ThreadDemoclass.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T04:09:40.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\Program.cs",
+              "RelativeDocumentMoniker": "Threading_demo\\Program.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Threading_demo\\Threading_demo\\Program.cs",
+              "RelativeToolTip": "Threading_demo\\Program.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAgwH0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T04:08:52.773Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

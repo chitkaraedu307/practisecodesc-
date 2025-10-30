@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="Model1.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2012" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityContainer Name="Model1StoreContainer">
+    <EntitySet Name="pizzas" EntityType="Model1.Store.pizzas" store:Type="Tables" Schema="dbo" />
+  </EntityContainer>
+  <EntityType Name="pizzas">
+    <Key>
+      <PropertyRef Name="Pid" />
+    </Key>
+    <Property Name="Pid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="pizzaname" Type="varchar" Nullable="false" MaxLength="20" />
+    <Property Name="Description" Type="nvarchar" Nullable="false" MaxLength="20" />
+    <Property Name="price" Type="int" Nullable="false" />
+    <Property Name="Type" Type="char" Nullable="false" MaxLength="20" />
+  </EntityType>
+</Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema xmlns="http://schemas.microsoft.com/ado/2009/11/edm" xmlns:cg="http://schemas.microsoft.com/ado/2006/04/codegeneration" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" Namespace="Model1" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" annotation:UseStrongSpatialTypes="false">
+        <EntityContainer Name="Model1Container" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="pizzas" EntityType="Model1.pizza" />
+          <EntitySet Name="pizzaorders" EntityType="Model1.pizzaorder" />
+          <AssociationSet Name="pizzapizzaorder" Association="Model1.pizzapizzaorder">
+            <End Role="pizza" EntitySet="pizzas" />
+            <End Role="pizzaorder" EntitySet="pizzaorders" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="pizza">
+          <Key>
+            <PropertyRef Name="Pid" />
+          </Key>
+          <Property Name="Pid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="pizzaname" Type="String" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Description" Type="String" Nullable="false" FixedLength="false" MaxLength="20" Unicode="true" />
+          <Property Name="price" Type="Int32" Nullable="false" />
+          <Property Name="Type" Type="String" Nullable="false" Unicode="false" MaxLength="20" FixedLength="true" />
+          <Property Name="pizzaorder_pizzaOid" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="pizzaorders" Relationship="Model1.pizzapizzaorder" FromRole="pizza" ToRole="pizzaorder" />
+        </EntityType>
+        <EntityType Name="pizzaorder">
+          <Key>
+            <PropertyRef Name="pizzaOid" />
+          </Key>
+          <Property Name="pizzaOid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <NavigationProperty Name="pizza" Relationship="Model1.pizzapizzaorder" FromRole="pizzaorder" ToRole="pizza" />
+          <Property Name="pizzaPid" Type="Int32" Nullable="false" />
+        </EntityType>
+        <Association Name="pizzapizzaorder">
+          <End Type="Model1.pizza" Role="pizza" Multiplicity="1" />
+          <End Type="Model1.pizzaorder" Role="pizzaorder" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="pizza">
+              <PropertyRef Name="Pid" />
+            </Principal>
+            <Dependent Role="pizzaorder">
+              <PropertyRef Name="pizzaPid" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+    <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Model1StoreContainer" CdmEntityContainer="Model1Container">
+    <EntitySetMapping Name="pizzas">
+      <EntityTypeMapping TypeName="IsTypeOf(Model1.pizza)">
+        <MappingFragment StoreEntitySet="pizzas">
+          <ScalarProperty Name="Pid" ColumnName="Pid" />
+          <ScalarProperty Name="pizzaname" ColumnName="pizzaname" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="price" ColumnName="price" />
+          <ScalarProperty Name="Type" ColumnName="Type" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping></edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <edmx:Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </edmx:Connection>
+    <edmx:Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="True" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+        <DesignerProperty Name="UseLegacyProvider" Value="False" />
+      </DesignerInfoPropertySet>
+    </edmx:Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

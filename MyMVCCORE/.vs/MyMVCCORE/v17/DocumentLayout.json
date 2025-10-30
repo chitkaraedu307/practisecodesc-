@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\repos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\repos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\views\\contact\\addcontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\views\\contact\\addcontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\models\\contactdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\models\\contactdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\models\\mycontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\models\\mycontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\views\\contact\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\views\\contact\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|c:\\users\\kapil.x1\\source\\repos\\mymvccore\\mymvccore\\views\\contact\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64385B23-1737-4738-9167-84147E96B136}|MyMVCCORE\\MyMVCCORE.csproj|solutionrelative:mymvccore\\views\\contact\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repos.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Repos.cs",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Repos.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Repos.cs",
+              "RelativeToolTip": "MyMVCCORE\\Repos.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwB0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:45:34.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\appsettings.json",
+              "RelativeDocumentMoniker": "MyMVCCORE\\appsettings.json",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\appsettings.json",
+              "RelativeToolTip": "MyMVCCORE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T06:57:52.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\Detail.cshtml",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Views\\Contact\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\Detail.cshtml",
+              "RelativeToolTip": "MyMVCCORE\\Views\\Contact\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T06:26:26.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "MyMVCCORE\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T06:18:33.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddContact.cshtml",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\AddContact.cshtml",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Views\\Contact\\AddContact.cshtml",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\AddContact.cshtml",
+              "RelativeToolTip": "MyMVCCORE\\Views\\Contact\\AddContact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T05:27:57.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MyMVCCORE\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:21:13.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Mycontact.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Models\\Mycontact.cs",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Models\\Mycontact.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Models\\Mycontact.cs",
+              "RelativeToolTip": "MyMVCCORE\\Models\\Mycontact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:21:11.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "MyMVCCORE\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:19:10.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MyMVCCORE\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:45:52.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContactDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Models\\ContactDBContext.cs",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Models\\ContactDBContext.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Models\\ContactDBContext.cs",
+              "RelativeToolTip": "MyMVCCORE\\Models\\ContactDBContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:16:28.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\Login.cshtml",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Views\\Contact\\Login.cshtml",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Views\\Contact\\Login.cshtml",
+              "RelativeToolTip": "MyMVCCORE\\Views\\Contact\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T06:42:05.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Program.cs",
+              "RelativeDocumentMoniker": "MyMVCCORE\\Program.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\MyMVCCORE\\MyMVCCORE\\Program.cs",
+              "RelativeToolTip": "MyMVCCORE\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:45:41.748Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 149,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

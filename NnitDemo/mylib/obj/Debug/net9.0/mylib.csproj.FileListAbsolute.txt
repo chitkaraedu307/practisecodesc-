@@ -1,0 +1,11 @@
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\bin\Debug\net9.0\mylib.deps.json
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\bin\Debug\net9.0\mylib.dll
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\bin\Debug\net9.0\mylib.pdb
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\mylib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\mylib.AssemblyInfoInputs.cache
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\mylib.AssemblyInfo.cs
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\mylib.csproj.CoreCompileInputs.cache
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\mylib.dll
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\refint\mylib.dll
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\mylib.pdb
+C:\Users\kapil.x1\source\repos\NnitDemo\mylib\obj\Debug\net9.0\ref\mylib.dll

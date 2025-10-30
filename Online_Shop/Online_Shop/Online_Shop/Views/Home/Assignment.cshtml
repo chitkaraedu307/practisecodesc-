@@ -1,0 +1,48 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Assignment</title>
+</head>
+<body>
+    <div>
+        @*@{
+            foreach(var i in ViewBag.arr)
+            {
+               @i
+
+            }
+        }*@
+
+        <form method="post">
+            <input type="text" name="t3" /><br />
+
+            <input type="text" name="t4" /><br />
+            <input type="submit" value="Print" /><br />
+        </form>
+
+        <ul>
+            @{
+                int a = ViewBag.i ?? 0;
+                while (a > 0)
+                {
+                    <li>@ViewBag.name</li>
+                    a--;
+                }
+            }
+        </ul>
+
+
+
+
+    </div>
+
+    
+</body>
+</html>

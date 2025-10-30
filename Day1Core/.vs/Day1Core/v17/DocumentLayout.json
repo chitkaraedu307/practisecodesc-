@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapil.x1\\source\\repos\\Day1Core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB1FE1F-5EA6-41B6-BB5B-C097108B3626}|Day1Core\\Day1Core.csproj|c:\\users\\kapil.x1\\source\\repos\\day1core\\day1core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB1FE1F-5EA6-41B6-BB5B-C097108B3626}|Day1Core\\Day1Core.csproj|solutionrelative:day1core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB1FE1F-5EA6-41B6-BB5B-C097108B3626}|Day1Core\\Day1Core.csproj|c:\\users\\kapil.x1\\source\\repos\\day1core\\day1core\\day1core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FCB1FE1F-5EA6-41B6-BB5B-C097108B3626}|Day1Core\\Day1Core.csproj|solutionrelative:day1core\\day1core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB1FE1F-5EA6-41B6-BB5B-C097108B3626}|Day1Core\\Day1Core.csproj|c:\\users\\kapil.x1\\source\\repos\\day1core\\day1core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB1FE1F-5EA6-41B6-BB5B-C097108B3626}|Day1Core\\Day1Core.csproj|solutionrelative:day1core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Day1Core\\Day1Core\\Class1.cs",
+              "RelativeDocumentMoniker": "Day1Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Day1Core\\Day1Core\\Class1.cs",
+              "RelativeToolTip": "Day1Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:53:19.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Day1Core",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Day1Core\\Day1Core\\Day1Core.csproj",
+              "RelativeDocumentMoniker": "Day1Core\\Day1Core.csproj",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Day1Core\\Day1Core\\Day1Core.csproj",
+              "RelativeToolTip": "Day1Core\\Day1Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T04:50:45.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\Day1Core\\Day1Core\\Program.cs",
+              "RelativeDocumentMoniker": "Day1Core\\Program.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\Day1Core\\Day1Core\\Program.cs",
+              "RelativeToolTip": "Day1Core\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:50:39.597Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

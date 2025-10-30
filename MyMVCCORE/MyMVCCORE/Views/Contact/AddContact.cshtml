@@ -1,0 +1,23 @@
+﻿@model MyMVCCORE.Models.Mycontact
+<form method="post">
+    <label>Enter FirstName</label>
+    <input type="text" asp-for="Firstname" class=" form-control" />
+    <span asp-validation-for="Firstname" class=" alert alert-danger"></span>
+    <label>Enter LastName</label>
+    <input type="text" asp-for="Lastname" class=" form-control" />/<a href="#"></a>
+    <span asp-validation-for="Lastname" class=" alert alert-danger"></span>
+
+    <label>Enter Email</label>
+    <input type="text" asp-for="Email" class=" form-control" />
+    <span asp-validation-for="Email" class=" alert alert-danger"></span>
+    <label>Enter PhoneNumber</label>
+    <input type="text" asp-for="Cphone" class=" form-control" />
+    <span asp-validation-for="Cphone" class=" alert alert-danger"></span>
+
+
+    <input type="submit" value="Add Contact" class="btn btn-primary mt-3" />
+
+</form>
+<div class=" btn btn-info">
+    @ViewBag.msg
+</div>

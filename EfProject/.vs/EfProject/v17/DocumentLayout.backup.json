@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|c:\\users\\kapil.x1\\source\\repos\\efproject\\codefirstframework\\migrations\\202510091125055_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|solutionrelative:codefirstframework\\migrations\\202510091125055_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|c:\\users\\kapil.x1\\source\\repos\\efproject\\codefirstframework\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|solutionrelative:codefirstframework\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7901A4B-4AFB-4213-BDA1-107DED61C33C}|Modelfirst\\Modelfirst.csproj|c:\\users\\kapil.x1\\source\\repos\\efproject\\modelfirst\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B7901A4B-4AFB-4213-BDA1-107DED61C33C}|Modelfirst\\Modelfirst.csproj|solutionrelative:modelfirst\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|c:\\users\\kapil.x1\\source\\repos\\efproject\\codefirstframework\\assigncrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|solutionrelative:codefirstframework\\assigncrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|c:\\users\\kapil.x1\\source\\repos\\efproject\\codefirstframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF39F6E3-7941-464C-8C2C-9D15205EB3D2}|codefirstframework\\codefirstframework.csproj|solutionrelative:codefirstframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "202510091125055_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\Migrations\\202510091125055_InitialCreate.cs",
+              "RelativeDocumentMoniker": "codefirstframework\\Migrations\\202510091125055_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\Migrations\\202510091125055_InitialCreate.cs",
+              "RelativeToolTip": "codefirstframework\\Migrations\\202510091125055_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:25:10.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "codefirstframework\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "codefirstframework\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:24:52.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\Modelfirst\\Model1.edmx",
+              "RelativeDocumentMoniker": "Modelfirst\\Model1.edmx",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\Modelfirst\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Modelfirst\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-09T11:12:55.969Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\Program.cs",
+              "RelativeDocumentMoniker": "codefirstframework\\Program.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\Program.cs",
+              "RelativeToolTip": "codefirstframework\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T10:30:11.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "assigncrud.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\assigncrud.cs",
+              "RelativeDocumentMoniker": "codefirstframework\\assigncrud.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\EfProject\\codefirstframework\\assigncrud.cs",
+              "RelativeToolTip": "codefirstframework\\assigncrud.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T10:19:04.185Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

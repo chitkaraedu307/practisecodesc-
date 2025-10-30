@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapil.x1\\source\\repos\\collections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|c:\\users\\kapil.x1\\source\\repos\\collections\\collections\\linqdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\linqdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|c:\\users\\kapil.x1\\source\\repos\\collections\\collections\\mystudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\mystudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\collection1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\collection1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|c:\\users\\kapil.x1\\source\\repos\\collections\\collections\\gendemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\gendemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A836A44-B322-4E69-B656-B0B81ADD19F0}|MyClassLib\\MyClassLib.csproj|c:\\users\\kapil.x1\\source\\repos\\collections\\myclasslib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A836A44-B322-4E69-B656-B0B81ADD19F0}|MyClassLib\\MyClassLib.csproj|solutionrelative:myclasslib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|c:\\users\\kapil.x1\\source\\repos\\collections\\collections\\studentproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\studentproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\studentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E19AB0-5D43-4797-8A49-04F646718CA1}|collections\\collections.csproj|solutionrelative:collections\\studentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyStudents.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\MyStudents.cs",
+              "RelativeDocumentMoniker": "collections\\MyStudents.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\MyStudents.cs",
+              "RelativeToolTip": "collections\\MyStudents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:09:33.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LinqDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\LinqDemo.cs",
+              "RelativeDocumentMoniker": "collections\\LinqDemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\LinqDemo.cs*",
+              "RelativeToolTip": "collections\\LinqDemo.cs*",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAIwIsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:31:00.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\MyClassLib\\Class1.cs",
+              "RelativeDocumentMoniker": "MyClassLib\\Class1.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\MyClassLib\\Class1.cs",
+              "RelativeToolTip": "MyClassLib\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:10:23.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Gendemo.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\Gendemo.cs",
+              "RelativeDocumentMoniker": "collections\\Gendemo.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\Gendemo.cs",
+              "RelativeToolTip": "collections\\Gendemo.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T05:31:39.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentMethod.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\StudentMethod.cs",
+              "RelativeDocumentMoniker": "collections\\StudentMethod.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\StudentMethod.cs",
+              "RelativeToolTip": "collections\\StudentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:32:51.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Studentproperty.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\Studentproperty.cs",
+              "RelativeDocumentMoniker": "collections\\Studentproperty.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\Studentproperty.cs",
+              "RelativeToolTip": "collections\\Studentproperty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:31:03.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "product.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\product.cs",
+              "RelativeDocumentMoniker": "collections\\product.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\product.cs",
+              "RelativeToolTip": "collections\\product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:22:53.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "collection1.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\collection1.cs",
+              "RelativeDocumentMoniker": "collections\\collection1.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\collection1.cs",
+              "RelativeToolTip": "collections\\collection1.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAIwF4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:20:27.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\Program.cs",
+              "RelativeDocumentMoniker": "collections\\Program.cs",
+              "ToolTip": "C:\\Users\\kapil.x1\\source\\repos\\collections\\collections\\Program.cs",
+              "RelativeToolTip": "collections\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:19:49.447Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
